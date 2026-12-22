@@ -4,6 +4,8 @@
 
 I run tech at [Bezalu](https://bezalu.com), an MSP out of Detroit, and I own [Morningwood Gaming](https://mw-gc.com). Most of what I build is C#, TypeScript and PowerShell on Azure- usually because something annoyed me twice.
 
+---
+
 <p>
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/csharp/csharp-original.svg" alt="C#" title="C#" width="36" height="36">
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/dotnetcore/dotnetcore-original.svg" alt=".NET" title=".NET" width="36" height="36">
@@ -24,6 +26,8 @@ I run tech at [Bezalu](https://bezalu.com), an MSP out of Detroit, and I own [Mo
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/grafana/grafana-original.svg" alt="Grafana" title="Grafana" width="36" height="36">
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/githubactions/githubactions-original.svg" alt="GitHub Actions" title="GitHub Actions" width="36" height="36">
 </p>
+
+---
 
 ## 🔨 On the workbench
 
