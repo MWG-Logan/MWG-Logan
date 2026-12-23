@@ -1,6 +1,6 @@
 # Hey, I'm Logan 👋
 
-**Fast food → helpdesk → CTO.** Around the internet I'm better known as **Woody**.
+Most of the internet knows me as **Woody**. I build tools for MSPs, game nights, and anything else that's begging to be automated.
 
 I run tech at [Bezalu](https://bezalu.com), an MSP out of Detroit, and I own [Morningwood Gaming](https://mw-gc.com). Most of what I build is C#, TypeScript and PowerShell on Azure- usually because something annoyed me twice.
 
